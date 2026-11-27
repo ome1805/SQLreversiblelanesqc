@@ -1,0 +1,326 @@
+@id,name,highway,lanes,lanes:reversible,oneway,oneway:conditional
+5340360,Sunflower Street,residential,2,,,"yes @ (Mo-Fr 07:30-08:30,14:00-15:00)"
+7738627,Seminole Drive,residential,,,yes,yes@(su)
+7739203,Jackson Boulevard,residential,,,,"yes @ ( Mo-Fr 07:15-08:15,14:15-15:15)"
+7740922,29th Avenue North,residential,,,,"yes @ (Mo-Su 07:00-08:30,13:30-15:30)"
+7744799,Hillsdale Road,residential,,,,"yes @ (Mo-Fr 07:30-08:30,14:30-15:30)"
+7770405,28th Avenue North,residential,,,,"yes @ (Mo-Su 07:00-08:30,13:00-15:30)"
+7791614,Julian Newman Street,residential,,,no,yes @ (Mo-Fr 13:00-14:00)
+7929365,West 5th Street,residential,,,,"yes @ (Mo-Fr 07:45-08:45,15:15-16:00; PH off; SH off)"
+8693142,South Rochester Road,secondary,4,,no,yes @ (2026 Apr 13-2026 Oct 31)
+8769697,Margareta Avenue,residential,,,,"yes @ (Mo-Fr 08:00-09:00,14:30-15:30)"
+9166180,Tryon Road Northeast,residential,,,,"yes @ (Mo-Fr 07:00-08:15,13:45-14:45; SH off)"
+11786548,,service,,,,yes @ (Mo-Fr)
+11795466,Layor Drive,residential,,,no,yes @ 07:00-15:00
+11803714,Bonny Boulevard,residential,,,,"yes @ (Mo-Fr 08:30-09:30,15:00-16:00)"
+11805646,Cecelia Drive,residential,,,,"yes @ (Mo-Fr 08:30-09:30,15:00-16:00)"
+11806136,Southview Avenue,residential,,,no,yes @ (Mo-Fr 14:00-17:00; SH off)
+12407318,Baker Circle,residential,,,,yes @ (Mo-Fr 07:30-8:30;14:00-15:00)
+12797058,Carl Stuart Road,residential,,,no,"yes @ (Mo-Fr 07:00-09:00, 14:00-16:00; PH off; SH off)"
+14081244,Robertson Drive,residential,,,yes,yes @ (Mo-Fr 08:00-09:00; 15:00-16:15; SH off)
+14088707,Cass Street,tertiary,3,1,,
+14091484,P Street,residential,,,no,yes @ (Mo-Fr 07:30-16:30)
+14209075,Clay Street,residential,2,,yes,yes @ (Mo-Fr 07:00-16:30)
+15527628,Pine Street,residential,,,reversible,yes @ (Mo-Fr 07:00-15:00)
+16251116,Clay Wade Bailey Bridge,primary,4,1,,
+16392064,Hillcrest Avenue,residential,,,,yes @ (Mo-Fr 07:00-16:00)
+19453659,Hermitage Avenue,primary,3,1,,
+20986446,Calvert Street,residential,,,,"yes @ (07.00-09.00,14.00-16.00)"
+21852395,Baldwin Road,residential,,,,yes @ (Mo-Fr 08:00-17:00)
+21856382,Kenmore Avenue,residential,,,,"yes @ (Mo-Fr 08:00-09:00, 14:30-15:30)"
+22084382,Arlington Circle,residential,,,,yes @ (Mo-Fr 8:00-16:00)
+22104329,West Sunset Drive,residential,,,,yes @ (Mo-Fr 08:00-16:00; SH off)
+22120747,South Center Street,residential,,,,yes @ (Su 00:00-12:00)
+23292648,Greenwood Avenue,residential,,,,"yes @ (Mo-Fr 08:00-09:30,14:45-15:45; SH off)"
+23731359,,service,,,,"yes @ (Mo-Fr 07:45-08:45, 14:30-15:30); no @ (SH)"
+24076089,Sacramento Avenue,residential,,,,"yes @ (Mo-Fr 07:45-09:45,14:45-15:45; SH off)"
+24081631,West 128th Place,residential,,,,yes @ (Sep-Jun: Mo-Fr 08:00-15:30; SH off)
+24083634,Pembroke Lane,residential,,,,yes @ (Mo-Fr 08:00-16:00)
+24089713,School Street,residential,,,,"yes @ (Mo-Fr 08:00-09:00,15:00-16:00;PH off;SH off)"
+24108991,Elm Street,residential,,,,yes @ (Mo-Fr 07:00-17:00)
+26231417,Kennedy Express Reversable Lane,motorway,1,,reversible,"yes @ (Mo-Th 12:30-23:00; Fr 13:30-23:00; Sa 14:00-17:00,20:30-00:00; Su 14:00-23:00); -1 @ (Mo-We 23:00-12:30; Th 23:00-13:30; Fr 23:00-14:00; Sa 17:00-20:30; Su 00:00-14:00,23:00-12:30)"
+26231424,Kennedy Express Reversable Lane,motorway,1,,reversible,"yes @ (Mo-Th 12:30-23:00; Fr 13:30-23:00; Sa 14:00-17:00,20:30-00:00; Su 14:00-23:00); -1 @ (Mo-We 23:00-12:30; Th 23:00-13:30; Fr 23:00-14:00; Sa 17:00-20:30; Su 00:00-14:00,23:00-12:30)"
+26231489,Kennedy Express Reversable Lane,motorway,1,,reversible,"yes @ (Mo-Th 12:30-23:00; Fr 13:30-23:00; Sa 14:00-17:00,20:30-00:00; Su 14:00-23:00); -1 @ (Mo-We 23:00-12:30; Th 23:00-13:30; Fr 23:00-14:00; Sa 17:00-20:30; Su 00:00-14:00,23:00-12:30)"
+26231672,Kennedy Express Reversible Lane,motorway,2,,reversible,"yes @ (Mo-Th 12:30-23:00; Fr 13:30-23:00; Sa 14:00-17:00,20:30-00:00; Su 14:00-23:00); -1 @ (Mo-We 23:00-12:30; Th 23:00-13:30; Fr 23:00-14:00; Sa 17:00-20:30; Su 00:00-14:00,23:00-12:30)"
+27878304,Kennedy Express Reversable Lane,motorway,2,,reversible,"yes @ (Mo-Th 12:30-23:00; Fr 13:30-23:00; Sa 14:00-17:00,20:30-00:00; Su 14:00-23:00); -1 @ (Mo-We 23:00-12:30; Th 23:00-13:30; Fr 23:00-14:00; Sa 17:00-20:30; Su 00:00-14:00,23:00-12:30)"
+27878305,Kennedy Express Reversable Lane,motorway,2,,reversible,"yes @ (Mo-Th 12:30-23:00; Fr 13:30-23:00; Sa 14:00-17:00,20:30-00:00; Su 14:00-23:00); -1 @ (Mo-We 23:00-12:30; Th 23:00-13:30; Fr 23:00-14:00; Sa 17:00-20:30; Su 00:00-14:00,23:00-12:30)"
+28085258,Kennedy Express Reversable Lane,motorway,2,,reversible,"yes @ (Mo-Th 12:30-23:00; Fr 13:30-23:00; Sa 14:00-17:00,20:30-00:00; Su 14:00-23:00); -1 @ (Mo-We 23:00-12:30; Th 23:00-13:30; Fr 23:00-14:00; Sa 17:00-20:30; Su 00:00-14:00,23:00-12:30)"
+28085259,Kennedy Express Reversable Lane,motorway,2,,reversible,"yes @ (Mo-Th 12:30-23:00; Fr 13:30-23:00; Sa 14:00-17:00,20:30-00:00; Su 14:00-23:00); -1 @ (Mo-We 23:00-12:30; Th 23:00-13:30; Fr 23:00-14:00; Sa 17:00-20:30; Su 00:00-14:00,23:00-12:30)"
+28207152,Kennedy Express Reversible Lane,motorway,2,,reversible,"yes @ (Mo-Th 12:30-23:00; Fr 13:30-23:00; Sa 14:00-17:00,20:30-00:00; Su 14:00-23:00); -1 @ (Mo-We 23:00-12:30; Th 23:00-13:30; Fr 23:00-14:00; Sa 17:00-20:30; Su 00:00-14:00,23:00-12:30)"
+28207153,Kennedy Express Reversible Lane,motorway,2,,reversible,"yes @ (Mo-Th 12:30-23:00; Fr 13:30-23:00; Sa 14:00-17:00,20:30-00:00; Su 14:00-23:00); -1 @ (Mo-We 23:00-12:30; Th 23:00-13:30; Fr 23:00-14:00; Sa 17:00-20:30; Su 00:00-14:00,23:00-12:30)"
+28207182,Kennedy Express Reversible Lane,motorway,2,,reversible,"yes @ (Mo-Th 12:30-23:00; Fr 13:30-23:00; Sa 14:00-17:00,20:30-00:00; Su 14:00-23:00); -1 @ (Mo-We 23:00-12:30; Th 23:00-13:30; Fr 23:00-14:00; Sa 17:00-20:30; Su 00:00-14:00,23:00-12:30)"
+28207183,Kennedy Express Reversible Lane,motorway,2,,reversible,"yes @ (Mo-Th 12:30-23:00; Fr 13:30-23:00; Sa 14:00-17:00,20:30-00:00; Su 14:00-23:00); -1 @ (Mo-We 23:00-12:30; Th 23:00-13:30; Fr 23:00-14:00; Sa 17:00-20:30; Su 00:00-14:00,23:00-12:30)"
+28207205,Kennedy Express Reversible Lane,motorway,2,,reversible,"yes @ (Mo-Th 12:30-23:00; Fr 13:30-23:00; Sa 14:00-17:00,20:30-00:00; Su 14:00-23:00); -1 @ (Mo-We 23:00-12:30; Th 23:00-13:30; Fr 23:00-14:00; Sa 17:00-20:30; Su 00:00-14:00,23:00-12:30)"
+28207208,Kennedy Express Reversible Lane,motorway,2,,reversible,"yes @ (Mo-Th 12:30-23:00; Fr 13:30-23:00; Sa 14:00-17:00,20:30-00:00; Su 14:00-23:00); -1 @ (Mo-We 23:00-12:30; Th 23:00-13:30; Fr 23:00-14:00; Sa 17:00-20:30; Su 00:00-14:00,23:00-12:30)"
+28239536,Kennedy Express Reversible Lane,motorway,2,,reversible,"yes @ (Mo-Th 12:30-23:00; Fr 13:30-23:00; Sa 14:00-17:00,20:30-00:00; Su 14:00-23:00); -1 @ (Mo-We 23:00-12:30; Th 23:00-13:30; Fr 23:00-14:00; Sa 17:00-20:30; Su 00:00-14:00,23:00-12:30)"
+28239537,Kennedy Express Reversible Lane,motorway,2,,reversible,"yes @ (Mo-Th 12:30-23:00; Fr 13:30-23:00; Sa 14:00-17:00,20:30-00:00; Su 14:00-23:00); -1 @ (Mo-We 23:00-12:30; Th 23:00-13:30; Fr 23:00-14:00; Sa 17:00-20:30; Su 00:00-14:00,23:00-12:30)"
+28239543,Kennedy Express Reversable Lane,motorway,2,,reversible,"yes @ (Mo-Th 12:30-23:00; Fr 13:30-23:00; Sa 14:00-17:00,20:30-00:00; Su 14:00-23:00); -1 @ (Mo-We 23:00-12:30; Th 23:00-13:30; Fr 23:00-14:00; Sa 17:00-20:30; Su 00:00-14:00,23:00-12:30)"
+28239544,Kennedy Express Reversable Lane,motorway,2,,reversible,"yes @ (Mo-Th 12:30-23:00; Fr 13:30-23:00; Sa 14:00-17:00,20:30-00:00; Su 14:00-23:00); -1 @ (Mo-We 23:00-12:30; Th 23:00-13:30; Fr 23:00-14:00; Sa 17:00-20:30; Su 00:00-14:00,23:00-12:30)"
+28239545,Kennedy Express Reversable Lane,motorway,2,,reversible,"yes @ (Mo-Th 12:30-23:00; Fr 13:30-23:00; Sa 14:00-17:00,20:30-00:00; Su 14:00-23:00); -1 @ (Mo-We 23:00-12:30; Th 23:00-13:30; Fr 23:00-14:00; Sa 17:00-20:30; Su 00:00-14:00,23:00-12:30)"
+28239547,Kennedy Express Reversable Lane,motorway,2,,reversible,"yes @ (Mo-Th 12:30-23:00; Fr 13:30-23:00; Sa 14:00-17:00,20:30-00:00; Su 14:00-23:00); -1 @ (Mo-We 23:00-12:30; Th 23:00-13:30; Fr 23:00-14:00; Sa 17:00-20:30; Su 00:00-14:00,23:00-12:30)"
+28239559,Kennedy Express Reversable Lane,motorway,2,,reversible,"yes @ (Mo-Th 12:30-23:00; Fr 13:30-23:00; Sa 14:00-17:00,20:30-00:00; Su 14:00-23:00); -1 @ (Mo-We 23:00-12:30; Th 23:00-13:30; Fr 23:00-14:00; Sa 17:00-20:30; Su 00:00-14:00,23:00-12:30)"
+28239569,Kennedy Express Reversable Lane,motorway,2,,reversible,"yes @ (Mo-Th 12:30-23:00; Fr 13:30-23:00; Sa 14:00-17:00,20:30-00:00; Su 14:00-23:00); -1 @ (Mo-We 23:00-12:30; Th 23:00-13:30; Fr 23:00-14:00; Sa 17:00-20:30; Su 00:00-14:00,23:00-12:30)"
+28239583,Kennedy Express Reversable Lane,motorway,2,,reversible,"yes @ (Mo-Th 12:30-23:00; Fr 13:30-23:00; Sa 14:00-17:00,20:30-00:00; Su 14:00-23:00); -1 @ (Mo-We 23:00-12:30; Th 23:00-13:30; Fr 23:00-14:00; Sa 17:00-20:30; Su 00:00-14:00,23:00-12:30)"
+28239584,Kennedy Express Reversable Lane,motorway,2,,reversible,"yes @ (Mo-Th 12:30-23:00; Fr 13:30-23:00; Sa 14:00-17:00,20:30-00:00; Su 14:00-23:00); -1 @ (Mo-We 23:00-12:30; Th 23:00-13:30; Fr 23:00-14:00; Sa 17:00-20:30; Su 00:00-14:00,23:00-12:30)"
+28239589,Kennedy Express Reversable Lane,motorway,2,,reversible,"yes @ (Mo-Th 12:30-23:00; Fr 13:30-23:00; Sa 14:00-17:00,20:30-00:00; Su 14:00-23:00); -1 @ (Mo-We 23:00-12:30; Th 23:00-13:30; Fr 23:00-14:00; Sa 17:00-20:30; Su 00:00-14:00,23:00-12:30)"
+28239591,Kennedy Express Reversable Lane,motorway,2,,reversible,"yes @ (Mo-Th 12:30-23:00; Fr 13:30-23:00; Sa 14:00-17:00,20:30-00:00; Su 14:00-23:00); -1 @ (Mo-We 23:00-12:30; Th 23:00-13:30; Fr 23:00-14:00; Sa 17:00-20:30; Su 00:00-14:00,23:00-12:30)"
+28239601,Kennedy Express Reversable Lane,motorway,2,,reversible,"yes @ (Mo-Th 12:30-23:00; Fr 13:30-23:00; Sa 14:00-17:00,20:30-00:00; Su 14:00-23:00); -1 @ (Mo-We 23:00-12:30; Th 23:00-13:30; Fr 23:00-14:00; Sa 17:00-20:30; Su 00:00-14:00,23:00-12:30)"
+28239602,Kennedy Express Reversable Lane,motorway,2,,reversible,"yes @ (Mo-Th 12:30-23:00; Fr 13:30-23:00; Sa 14:00-17:00,20:30-00:00; Su 14:00-23:00); -1 @ (Mo-We 23:00-12:30; Th 23:00-13:30; Fr 23:00-14:00; Sa 17:00-20:30; Su 00:00-14:00,23:00-12:30)"
+28239632,Kennedy Express Reversable Lane,motorway,2,,reversible,"yes @ (Mo-Th 12:30-23:00; Fr 13:30-23:00; Sa 14:00-17:00,20:30-00:00; Su 14:00-23:00); -1 @ (Mo-We 23:00-12:30; Th 23:00-13:30; Fr 23:00-14:00; Sa 17:00-20:30; Su 00:00-14:00,23:00-12:30)"
+28239640,Kennedy Express Reversable Lane,motorway,2,,reversible,"yes @ (Mo-Th 12:30-23:00; Fr 13:30-23:00; Sa 14:00-17:00,20:30-00:00; Su 14:00-23:00); -1 @ (Mo-We 23:00-12:30; Th 23:00-13:30; Fr 23:00-14:00; Sa 17:00-20:30; Su 00:00-14:00,23:00-12:30)"
+28239670,Kennedy Express Reversable Lane,motorway,2,,reversible,"yes @ (Mo-Th 12:30-23:00; Fr 13:30-23:00; Sa 14:00-17:00,20:30-00:00; Su 14:00-23:00); -1 @ (Mo-We 23:00-12:30; Th 23:00-13:30; Fr 23:00-14:00; Sa 17:00-20:30; Su 00:00-14:00,23:00-12:30)"
+28239685,Kennedy Express Reversable Lane,motorway,2,,reversible,"yes @ (Mo-Th 12:30-23:00; Fr 13:30-23:00; Sa 14:00-17:00,20:30-00:00; Su 14:00-23:00); -1 @ (Mo-We 23:00-12:30; Th 23:00-13:30; Fr 23:00-14:00; Sa 17:00-20:30; Su 00:00-14:00,23:00-12:30)"
+28256509,Kennedy Express Reversable Lane,motorway,2,,reversible,"yes @ (Mo-Th 12:30-23:00; Fr 13:30-23:00; Sa 14:00-17:00,20:30-00:00; Su 14:00-23:00); -1 @ (Mo-We 23:00-12:30; Th 23:00-13:30; Fr 23:00-14:00; Sa 17:00-20:30; Su 00:00-14:00,23:00-12:30)"
+28259108,Kennedy Express Reversable Lane,motorway,2,,reversible,"yes @ (Mo-Th 12:30-23:00; Fr 13:30-23:00; Sa 14:00-17:00,20:30-00:00; Su 14:00-23:00); -1 @ (Mo-We 23:00-12:30; Th 23:00-13:30; Fr 23:00-14:00; Sa 17:00-20:30; Su 00:00-14:00,23:00-12:30)"
+28259110,Kennedy Express Reversable Lane,motorway,1,,reversible,"yes @ (Mo-Th 12:30-23:00; Fr 13:30-23:00; Sa 14:00-17:00,20:30-00:00; Su 14:00-23:00); -1 @ (Mo-We 23:00-12:30; Th 23:00-13:30; Fr 23:00-14:00; Sa 17:00-20:30; Su 00:00-14:00,23:00-12:30)"
+28259133,Kennedy Express Reversable Lane,motorway,2,,reversible,"yes @ (Mo-Th 12:30-23:00; Fr 13:30-23:00; Sa 14:00-17:00,20:30-00:00; Su 14:00-23:00); -1 @ (Mo-We 23:00-12:30; Th 23:00-13:30; Fr 23:00-14:00; Sa 17:00-20:30; Su 00:00-14:00,23:00-12:30)"
+32967301,Clay Wade Bailey Bridge,primary,5,1,no,
+38105778,King Street,primary,2,,no,yes @ (Th-Sa 18:00-03:00)
+51804973,Dodge Street,trunk,5,1,no,
+54219346,Smithfield Street,secondary,3,1,yes,
+56716742,Kennedy Express Reversible Lane,motorway,1,,reversible,"yes @ (Mo-Th 12:30-23:00; Fr 13:30-23:00; Sa 14:00-17:00,20:30-00:00; Su 14:00-23:00); -1 @ (Mo-We 23:00-12:30; Th 23:00-13:30; Fr 23:00-14:00; Sa 17:00-20:30; Su 00:00-14:00,23:00-12:30)"
+59148834,Ashland Avenue,residential,2,,,yes @ (Mo-Fr 07:30-16:00; SH off)
+100090641,Dodge Street,trunk,5,1,no,
+100090653,Dodge Street,trunk,5,1,no,
+111782486,Kennedy Express Reversable Lane,motorway,2,,reversible,"yes @ (Mo-Th 12:30-23:00; Fr 13:30-23:00; Sa 14:00-17:00,20:30-00:00; Su 14:00-23:00); -1 @ (Mo-We 23:00-12:30; Th 23:00-13:30; Fr 23:00-14:00; Sa 17:00-20:30; Su 00:00-14:00,23:00-12:30)"
+111782487,Kennedy Express Reversible Lane,motorway,2,,reversible,"yes @ (Mo-Th 12:30-23:00; Fr 13:30-23:00; Sa 14:00-17:00,20:30-00:00; Su 14:00-23:00); -1 @ (Mo-We 23:00-12:30; Th 23:00-13:30; Fr 23:00-14:00; Sa 17:00-20:30; Su 00:00-14:00,23:00-12:30)"
+111782488,Kennedy Express Reversable Lane,motorway,2,,reversible,"yes @ (Mo-Th 12:30-23:00; Fr 13:30-23:00; Sa 14:00-17:00,20:30-00:00; Su 14:00-23:00); -1 @ (Mo-We 23:00-12:30; Th 23:00-13:30; Fr 23:00-14:00; Sa 17:00-20:30; Su 00:00-14:00,23:00-12:30)"
+111782489,Kennedy Express Reversable Lane,motorway,2,,reversible,"yes @ (Mo-Th 12:30-23:00; Fr 13:30-23:00; Sa 14:00-17:00,20:30-00:00; Su 14:00-23:00); -1 @ (Mo-We 23:00-12:30; Th 23:00-13:30; Fr 23:00-14:00; Sa 17:00-20:30; Su 00:00-14:00,23:00-12:30)"
+111782490,Kennedy Express Reversable Lane,motorway,2,,reversible,"yes @ (Mo-Th 12:30-23:00; Fr 13:30-23:00; Sa 14:00-17:00,20:30-00:00; Su 14:00-23:00); -1 @ (Mo-We 23:00-12:30; Th 23:00-13:30; Fr 23:00-14:00; Sa 17:00-20:30; Su 00:00-14:00,23:00-12:30)"
+111782492,Kennedy Express Reversable Lane,motorway,2,,reversible,"yes @ (Mo-Th 12:30-23:00; Fr 13:30-23:00; Sa 14:00-17:00,20:30-00:00; Su 14:00-23:00); -1 @ (Mo-We 23:00-12:30; Th 23:00-13:30; Fr 23:00-14:00; Sa 17:00-20:30; Su 00:00-14:00,23:00-12:30)"
+112926359,West Glen Avenue,tertiary,,,,-1 @ (2022 May 01-2022 Jul 01)
+118528824,Dodge Street,trunk,5,1,no,
+156977376,Chardon Road,primary,2,,no,yes @ 2024 10 Sept-2024 Oct 15
+156977377,Chardon Road,primary,2,,no,yes @ 2024 10 Sept-2024 Oct 15
+174309255,King Street,primary,4,,no,yes @ (Th-Sa 18:00-03:00)
+182072342,Lancer Lane,unclassified,3,,,yes @ stadium events
+186974863,Dodge Street,trunk,5,1,no,
+186974865,Dodge Street,trunk,5,1,no,
+186974866,Dodge Street,trunk,5,1,no,
+186976010,Dodge Street,trunk,5,1,no,
+186976011,Dodge Street,trunk,5,1,no,
+186976012,Dodge Street,trunk,5,1,no,
+186976013,Dodge Street,trunk,5,1,no,
+186976014,Dodge Street,trunk,5,1,no,
+186976017,Dodge Street,trunk,5,1,no,
+186976021,Dodge Street,trunk,5,1,no,
+186976026,Dodge Street,trunk,5,1,no,
+186976027,Dodge Street,trunk,5,1,no,
+186976029,Dodge Street,trunk,5,1,no,
+186976469,Dodge Street,trunk,5,1,no,
+186976493,Dodge Street,trunk,5,1,no,
+186977092,Dodge Street,trunk,5,1,no,
+186977095,Dodge Street,trunk,5,1,no,
+186981751,Dodge Street,trunk,5,1,no,
+186981757,Dodge Street,trunk,5,1,no,
+186981763,Dodge Street,trunk,5,1,no,
+186981765,Dodge Street,trunk,5,1,no,
+186981766,Dodge Street,trunk,5,1,no,
+186981768,Dodge Street,trunk,5,1,no,
+186981783,Dodge Street,trunk,5,1,no,
+186981786,Dodge Street,trunk,5,1,no,
+186981787,Dodge Street,trunk,5,1,no,
+186981788,Dodge Street,trunk,5,1,no,
+188158632,Q Street,residential,,,,"yes @ (Mo-Fr 08:15-09:15, 15:15-16:15)"
+191021636,,service,,,yes,Mo-Fr 06:00-18:00
+207607216,Clay Wade Bailey Bridge,primary,3,1,,
+272466975,Ashland Avenue,residential,2,,,yes @ (Mo-Fr 07:30-16:00;PH off;SH off)
+272466984,Lemoyne Street,residential,2,,,yes @ (Mo-Fr 07:30-16:00;PH off;SH off)
+360747816,Theota Avenue,residential,,,,"yes @ (Mo-Fr 08:30-09:30,15:00-16:00)"
+383183176,Chalfonte Avenue,residential,,,no,yes @ (Mo-Fr 07:00-16:00)
+392028593,Dodge Street,trunk,5,1,no,
+392028594,Dodge Street,trunk,5,1,no,
+393341332,Dodge Street,trunk,5,1,no,
+393341333,Dodge Street,trunk,5,1,no,
+429486750,Southwest Western Avenue,residential,2,,,"yes @ (Mo-Fr 07:30-08:00, 14:45-15:15)"
+458386330,Chalfonte Avenue,residential,,,no,yes @ (Mo-Fr 07:00-16:00)
+469521790,Madison Street North,residential,,,no,yes @ (Mo-Fr 07:10-15:10)
+469531117,Houston Street North,residential,,,,yes @ (Mo-Fr 07:10-15:10)
+469531131,1st Avenue,residential,,,,yes @ (Mo-Fr 07:10-15:10)
+478532372,Dodge Street,trunk,5,1,no,
+478532373,Dodge Street,trunk,5,1,no,
+503524100,South Rochester Road,secondary,5,,no,yes @ (2026 Apr 13-2026 Oct 31)
+503525428,Rochester Road,secondary,5,,no,yes @ (2026 Apr 13-2026 Oct 31)
+509312200,North Columbia Street,trunk,7,1,,
+548484332,Upper South Loop,cycleway,,,,"forward @ Mo,We,Fr,Su;backward @ Tu,Th,Sa"
+548487672,North Loop,cycleway,,,,"forward @ Mo,We,Fr,Su;backward @ Tu,Th,Sa"
+548487673,North Loop,cycleway,,,,"forward @ Mo,We,Fr,Su;backward @ Tu,Th,Sa"
+548487674,Overlook Connector,cycleway,,,,"forward @ Mo,We,Fr,Su;backward @ Tu,Th,Sa"
+548487676,North Loop,cycleway,,,,"forward @ Mo,We,Fr,Su;backward @ Tu,Th,Sa"
+559678378,East Maple Street,primary,5,1,,
+585775046,Grove Street,residential,,,,yes @ (Mo-Fr 07:00-16:00)
+585775050,Greenwood Avenue,residential,,,,yes @ (Mo-Fr 07:00-16:00)
+615984452,Auburn Street,residential,2,,,"yes @ (Mo-Fr 08:00-09:00,15:00-16:00)"
+616658782,Pickford Avenue,residential,,,,"yes @ (Mo-Fr 08:00-09:00,14:30-15:30)"
+645506402,North Columbia Street,trunk,6,1,,
+658902827,West 75th Street,residential,,,,"yes @ (Sep-Jun: Mo-Fr 07:00-09:00,14:00-16:00; SH off)"
+659996153,Gage Street,residential,,,,yes @ (Mo-Fr 14:30-15:30)
+659999230,Abbottsford Road,residential,,,,yes @ (Mo-Fr 07:30-08:30)
+660001770,Ridge Avenue,residential,,,,"yes @ (Mo-Fr 08:00-09:00,14:30-15:30)"
+660025024,50th Court,residential,,,,"yes @ (Mo-Fr 08:00-08:45,15:00-15:45)"
+660025026,Brandt Avenue,residential,,,,"yes @ (Mo-Fr 08:00-08:45,15:00-15:45)"
+660027657,Cumberland Avenue,residential,,,,yes @ (Mo-Fr 07:30-16:00;PH off;SH off)
+660557704,Hillside Avenue,residential,,,,yes @ (Mo-Fr 08:00-16:00; SH off)
+660557707,Fairfield Avenue,residential,,,,yes @ (Mo-Fr 08:00-16:00; SH off)
+660579595,Washington Avenue,residential,,,,"yes @ (Mo-Fr 08:00-09:00,15:15-16:15)"
+660582160,North Elizabeth Street,residential,,,no,"yes @ (Mo-Fr 08:00-09:00,15:00-16:00; SH off)"
+661221955,North Harvard Avenue,residential,,,,yes @ (Mo-Fr 08:00-16:00; SH off)
+661223151,Thomas Street,residential,,,,yes @ (Mo-Fr 08:00-16:00; SH off)
+661223153,34th Avenue,residential,,,,yes @ (Mo-Fr 08:00-16:00; SH off)
+661229909,Oak Avenue,residential,2,,,yes @ (Mo-Fr 07:30-16:00; SH off)
+661281519,Beloit Avenue,residential,,,,yes @ (Mo-Fr 08:00-16:00; PH off)
+661281528,Thomas Avenue,residential,,,,yes @ (Mo-Fr 08:00-16:00; PH off)
+661281531,78th Street,residential,,,,yes @ (Mo-Fr 08:00-16:00; PH off)
+661297167,Hannah Avenue,residential,,,,yes @ (Mo-Fr 07:00-16:00; SH off)
+662489725,Pickford Avenue,residential,,,,"yes @ (Mo-Fr 08:00-09:00,14:30-15:30)"
+662489726,Pickford Avenue,residential,,,,"yes @ (Mo-Fr 08:00-09:00,14:30-15:30)"
+662880183,Farnam Street,secondary,2,,reversible,-1 @ (Mo-Fr 07:00-09:00); yes @ (Mo-Fr 16:00-18:00)
+663184208,Dodge Street,trunk,5,1,no,
+673004640,Franklin Avenue,residential,2,,,yes@(Mo-Fr 07:30-16:00)
+674670022,5th Street,primary,2,,no,yes @ (2025 Oct 14-2026 Dec 01)
+676152663,Clay Wade Bailey Bridge,primary,3,1,no,
+678811940,Main Street,primary,3,1,,
+678811944,,primary,3,1,,
+680264662,Kennedy Express Reversable Lane,motorway,2,,reversible,"yes @ (Mo-Th 12:30-23:00; Fr 13:30-23:00; Sa 14:00-17:00,20:30-00:00; Su 14:00-23:00); -1 @ (Mo-We 23:00-12:30; Th 23:00-13:30; Fr 23:00-14:00; Sa 17:00-20:30; Su 00:00-14:00,23:00-12:30)"
+680264663,Kennedy Express Reversable Lane,motorway,2,,reversible,"yes @ (Mo-Th 12:30-23:00; Fr 13:30-23:00; Sa 14:00-17:00,20:30-00:00; Su 14:00-23:00); -1 @ (Mo-We 23:00-12:30; Th 23:00-13:30; Fr 23:00-14:00; Sa 17:00-20:30; Su 00:00-14:00,23:00-12:30)"
+683519537,West Church Street,residential,,,,yes @ (Su 06:00-13:00)
+683638773,Dodge Street,trunk,5,1,no,
+685779236,Robert Avenue,residential,,,yes,yes @ (Mo-Sa 16:00-19:00)
+690367407,Smithville Highway,primary,5,1,,
+696300902,North 51st Street,residential,,,no,yes @ (Mo-Fr 08:30-16:30; PH off; SH off)
+704793811,G Street,residential,,,,"yes @ (Mo-Fr 08:00-09:15,15:00-16:15)"
+719644397,,service,,,yes,"yes@(Mo-Fr 07:30-08:30, 14:15-15:00)"
+725371389,Rochester Road,secondary,4,,no,yes @ (2026 Apr 13-2026 Oct 31)
+725371390,Rochester Road,secondary,4,,no,yes @ (2026 Apr 13-2026 Oct 31)
+726077454,South Rochester Road,secondary,4,,no,yes @ (2026 Apr 13-2026 Oct 31)
+726077455,South Rochester Road,secondary,4,,no,yes @ (2026 Apr 13-2026 Oct 31)
+726077456,South Rochester Road,secondary,4,,no,yes @ (2026 Apr 13-2026 Oct 31)
+726163838,Hillcrest Lane,residential,,,,"yes @ (Mo-Fr 08:30-09:30,15:00-16:00)"
+727084146,Greenwood Avenue,residential,,,,yes @ (Mo-Fr 07:00-16:00)
+731546356,,service,,,,"yes @ (08:00-10:00,14:00-16:00)"
+731546357,,service,,,,"yes @ (09:00-09:30,15:15-15:45)"
+741665186,Tate Avenue,residential,2,,,"yes @ (Mo-Fr 07:00-08:30,13:30-15:00; SH off)"
+751466568,Anthony Street,residential,,,,yes @ (Su 08:00-13:00)
+755062870,Diversey Parkway,residential,,,,"yes @ (Mon-fri 08:00-09:30, 15:00-16:00)"
+758474526,,service,,,no,yes @ 14:30-15:15
+759479683,Dodge Street,trunk,5,1,no,
+759479692,Dodge Street,trunk,5,1,no,
+762175825,,service,,,,yes @ (07:00-16:00)
+766815501,Dodge Street,trunk,5,1,no,
+766815509,Dodge Street,trunk,5,1,no,
+771579993,King Street,primary,,,no,yes @ (Th-Sa 18:00-03:00)
+807711820,Park Avenue,residential,2,,,yes @ (Mo-Fr 07:30-16:00)
+825349446,98th Street,residential,,,,"yes @ (Mo-Fr 08:00-08:45,15:00-15:45)"
+832142234,Walnut Street,residential,,,,yes @ (Mo-Fr 08:00-16:30)
+839161100,North 31st Street,residential,,,no,yes @ (Mo-Fr 07:00-16:30; PH off)
+839162672,Dodge Street,trunk,5,1,no,
+839162673,Dodge Street,trunk,5,1,no,
+839162674,Dodge Street,trunk,5,1,no,
+839162675,Dodge Street,trunk,5,1,no,
+839162677,Dodge Street,trunk,5,1,no,
+839162678,Dodge Street,trunk,5,1,no,
+839162679,Farnam Street,secondary,2,,reversible,-1 @ (Mo-Fr 07:00-09:00); yes @ (Mo-Fr 16:00-18:00)
+839162680,Dodge Street,trunk,5,1,no,
+839162681,Dodge Street,trunk,5,1,no,
+839162682,Dodge Street,trunk,5,1,no,
+839162684,Dodge Street,trunk,5,1,no,
+839162685,Dodge Street,trunk,5,1,no,
+839162688,Dodge Street,trunk,6,1,no,
+852292393,Terrace Drive,tertiary,,,,yes @ (Mo-Fr 07:00-16:00)
+871752763,Clay Wade Bailey Bridge,primary,5,1,no,
+876195339,Pryor Road,unclassified,2,,reversible,yes @ (Mo-Fr 06:00-8:00); -1 @ (Mo-Fr 15:00-17:00)
+885846500,,service,,,,yes @ (Su 06:00-13:00)
+896885419,North Elizabeth Street,residential,,,no,"yes @ (Mo-Fr 08:00-09:00,15:00-16:00; SH off)"
+923627968,,service,,,,yes @ (Mo-Fr 08:30-16:00)
+936110805,,service,,,reversible,yes @ (Mo-Fr)
+939263938,Prairie Rose Lane,residential,2,,,"yes @ (Mo-Fr 07:30-08:30,14:00-15:00)"
+939970815,Nashville Avenue,residential,,,,yes @ (Mo-Fr 07:00-16:00)
+940336116,South Rutherford Avenue,residential,,,,"yes @ (Mo-Fr 08:15-09:00, 15:00-15:45)"
+952545256,Kennedy Express Reversable Lane,motorway,2,,reversible,"yes @ (Mo-Th 12:30-23:00; Fr 13:30-23:00; Sa 14:00-17:00,20:30-00:00; Su 14:00-23:00); -1 @ (Mo-We 23:00-12:30; Th 23:00-13:30; Fr 23:00-14:00; Sa 17:00-20:30; Su 00:00-14:00,23:00-12:30)"
+952545259,Kennedy Express Reversable Lane,motorway,2,,reversible,"yes @ (Mo-Th 12:30-23:00; Fr 13:30-23:00; Sa 14:00-17:00,20:30-00:00; Su 14:00-23:00); -1 @ (Mo-We 23:00-12:30; Th 23:00-13:30; Fr 23:00-14:00; Sa 17:00-20:30; Su 00:00-14:00,23:00-12:30)"
+959695521,Glenwood Avenue,residential,,,,yes @ (Su 06:00-18:00)
+967402666,Hermitage Avenue,primary,4,1,,
+973565704,South 35th Street,residential,,,,yes @ (Mo-Fr 15:00-16:30)
+978759665,Clay Road Southwest,tertiary,4,1,no,
+978759669,Clay Road Southwest,tertiary,4,1,no,
+997279766,Florence Avenue,residential,,,no,"-1 @ (Mo-Fr 08:00-09:00,15:00-16:00; PH off; SH off)"
+999338275,Dodge Street,trunk,5,1,no,
+1027375939,School Road,residential,,,reversible,yes @ (Mo-Fr 07:00-15:00)
+1027390027,Knoxville Highway,primary,5,1,,
+1027611066,Main Street,primary,3,1,,
+1027621103,East 46th Street,secondary,3,1,,
+1041309907,Chardon Road,primary,5,,no,yes @ 2024 10 Sept-2024 Oct 15
+1041309908,Chardon Road,primary,4,,no,yes @ 2024 10 Sept-2024 Oct 15
+1043353288,Central Avenue,residential,,,,"yes @ (Mo-Su 07:30-08:30,13:30-15:00)"
+1066610784,Professor Road,residential,,,yes,yes @ (Mo-Fr 07:00-16:00; SH off)
+1073049742,Queens Highway,residential,,,no,yes @ 07:00-15:00
+1074795047,Central Court,service,,,yes,yes @ (06:00-18:00)
+1077929148,Montevallo Lane,residential,,,,"yes @ (Mo-Fr 07:30-08:30,14:30-15:30)"
+1079924029,Lavergne Avenue,residential,,,,yes @ (Mo-Fr 07:00-16:00; SH off)
+1094382234,Dodge Street,trunk,5,1,no,
+1094382235,Dodge Street,trunk,5,1,no,
+1094382243,Dodge Street,trunk,5,1,no,
+1095587454,Dodge Street,trunk,5,1,no,
+1097427037,Dodge Street,trunk,5,1,no,
+1097432317,Dodge Street,trunk,5,1,no,
+1097432322,Dodge Street,trunk,5,1,no,
+1097432328,Dodge Street,trunk,5,1,no,
+1097432333,Dodge Street,trunk,5,1,no,
+1131087491,Dodge Street,trunk,6,1,no,
+1131087492,Dodge Street,trunk,5,1,no,
+1131087494,Dodge Street,trunk,5,1,no,
+1134879696,Orange Trail,path,,,reversible,-1 @ odd_day_number
+1134879697,Orange Trail,path,,,reversible,-1 @ odd_day_number
+1134879699,Orange Trail,path,,,reversible,-1 @ odd_day_number
+1134879700,Orange Trail,path,,,reversible,-1 @ odd_day_number
+1134879701,Orange Trail,path,,,reversible,-1 @ odd_day_number
+1134879702,Orange Trail,path,,,reversible,-1 @ odd_day_number
+1134879707,Orange Trail,path,,,reversible,-1 @ odd_day_number
+1134879709,Orange Trail,path,,,reversible,-1 @ odd_day_number
+1163571538,,service,,,,"yes@(Mo-Fr 07:30-08:30, 14:15-15:00)"
+1192545646,West Glen Avenue,tertiary,,,,-1 @ (2022 May 01-2022 Jul 01)
+1192545647,West Glen Avenue,tertiary,,,,-1 @ (2022 May 01-2022 Jul 01)
+1197099095,Phillips Avenue,residential,,,,yes @ Su (08:00-13:00)
+1205366692,East Pleasant Lane,residential,,,,yes @ (Mo-Fr 08:00-16:00)
+1209427437,Cass Street,tertiary,3,1,,
+1294623201,Dodge Street,trunk,6,1,no,
+1294623202,Dodge Street,trunk,6,1,no,
+1308949824,Avenue S,residential,,,,"yes @ (Mo-Fr 07:30-08:30,13:30-15:30)"
+1316158679,Chardon Road,primary,2,,no,yes @ 2024 10 Sept-2024 Oct 15
+1316158680,Chardon Road,primary,2,,no,yes @ 2024 10 Sept-2024 Oct 15
+1333148554,North Cassady Avenue,tertiary,3,,no,yes @ (2025 Jul 10-2026 Nov 30)
+1333148555,North Cassady Avenue,tertiary,2,,no,yes @ (2025 Jul 10-2026 Nov 30)
+1337960476,South Atlanta Street,primary,4,1,,
+1337960477,South Atlanta Street,primary,4,1,,
+1363283993,South Atlanta Street,primary,5,1,,
+1371039947,Chardon Road,primary,3,,no,yes @ 2024 10 Sept-2024 Oct 15
+1372129568,Sacramento Avenue,residential,,,,"yes @ (Mo-Fr 07:45-09:45,14:45-15:45; SH off)"
+1377429838,West Franklin Street,residential,,,,"yes @ (Mo-Fr 07:30-09:30,14:00-16:00; SH off)"
+1387943585,Clay Wade Bailey Bridge,primary,5,1,no,
+1415675548,Commerce Street,tertiary,3,,no,yes @ (2025 July 21-2026 May 21)
+1420108210,South 127th Street,residential,,,no,"yes @ (Mo-Fr 8:30-9:15, 15:15-16:00)"
+1426752194,Kennedy Express Reversible Lane,motorway,2,,reversible,"yes @ (Mo-Th 12:30-23:00; Fr 13:30-23:00; Sa 14:00-17:00,20:30-00:00; Su 14:00-23:00); -1 @ (Mo-We 23:00-12:30; Th 23:00-13:30; Fr 23:00-14:00; Sa 17:00-20:30; Su 00:00-14:00,23:00-12:30)"
+1428961803,Dodge Street,trunk,5,1,no,
+1428961804,Dodge Street,trunk,5,1,no,
+1428961805,Dodge Street,trunk,5,1,no,
+1442561297,,service,,,no,yes @ (Mo-Fr 16:30-16:45)
+1450422628,5th Street,primary,2,,no,yes @ (2025 Oct 14-2026 Dec 01)
+1473497267,North Story Avenue,residential,,,,yes @ (Mo-Fr 07:00-15:30;SH off)
+1473497283,North Story Avenue,residential,,,,yes @ (Mo-Fr 07:00-15:30;SH off)
+1479099532,Sevier Street,residential,,,yes,yes @ (Mo-Fr 07:10-08:10; 15:00-16:00; SH off)
+1480458732,South 18th Street,residential,,,no,yes @ (Mo-Fr 08:00-16:30; SH off)
+1485646042,Binney Street,residential,,,no,"yes @ (Mo-Fr 08:00-09:15,15:00-16:30; SH off)"
+1491079472,Southeast 5th Street,residential,,,,yes @ (Mo-Fr 07:00-16:30;SH off)
+1495757062,North Cassady Avenue,secondary,,,no,yes @ (2025 Jul 10-2026 Nov 30)
+1501340533,,service,,,,"yes @ (Mo-Su 07:00-08:30,14:00-15:30)"
+1504807808,Southwest Western Avenue,residential,2,,,"yes @ (Mo-Fr 07:30-08:00, 14:45-15:15)"
+1522241003,Lake Road,residential,,,no,yes @ (Mo-Fr 07:00-15:00; SH off)
+1525449807,Florence Avenue,residential,,,no,"-1 @ (Mo-Fr 08:00-09:00,15:00-16:00; PH off; SH off)"
+1537964262,,,,,,yes @ (Mo-Fr 07:00-16:00; SH off)
+1543209934,North 78th Street,tertiary,,,no,"yes @ (Mo-Fr 08:00-09:00,15:30-16:30; PH off; SH off)"
+1549772099,Wilks Way,unclassified,,,no,yes @ 07:00-15:00
+1558176272,North John Street,residential,,,no,"yes @ (Aug-May Mo-Fr 07:30-09:00,13:30-15:00; SH off)"
+1559387355,North John Street,residential,,,no,"yes @ (Aug-May Mo-Fr 07:30-09:00,13:30-15:00; SH off)"
+1559387356,North John Street,residential,,,no,"yes @ (Aug-May Mo-Fr 07:30-09:00,13:30-15:00; SH off)"
+1559387358,North John Street,residential,,,no,"yes @ (Aug-May Mo-Fr 07:30-09:00,13:30-15:00; SH off)"
+1577467325,West 5th Street,residential,,,,"yes @ (Mo-Fr 07:45-08:45,15:15-16:00; PH off; SH off)"
